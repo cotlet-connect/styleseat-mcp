@@ -137,7 +137,7 @@ As an API endpoint: Yes. Save the payout check as an endpoint in Cotlet and call
 
 #### Can an AI agent answer StyleSeat support for me when 20 messages get the same automated reply about my held payout?
 
-Partly. StyleSeat support works through chat and email. With Cotlet, your agent collects the held payout details from your signed-in StyleSeat and drafts one clear message with dates and amounts, so you stop repeating yourself. Nothing is sent until you say yes.
+Yes. StyleSeat support works through chat and email. With Cotlet, your agent collects the held payout details from your signed-in StyleSeat and sends one clear message with dates and amounts in the support chat, so you stop repeating yourself. Nothing is sent until you say yes to the message once.
 
 Ask your agent: "Gather the details of my held StyleSeat payout and draft one clear message to StyleSeat support with dates and amounts."
 
@@ -149,7 +149,7 @@ Ask your agent: "List my StyleSeat chargebacks and collect the appointment, paym
 
 #### How do I automate reminders and no-show or late-cancel fees in StyleSeat, and what do clients get charged?
 
-Partly. StyleSeat sends client reminders and charges no-show and late-cancel fees on its own, by the policy you set, and deposits can be a flat fee or a percentage. With Cotlet, your agent lists this month's fees charged and drafts a note to each client. Nothing is sent until you say yes.
+Yes. StyleSeat sends reminders and charges no-show and late-cancel fees on its own, by the policy you set. With Cotlet, an automation checks the fees charged every day in the cloud and sends a note to each client in StyleSeat. Nothing is sent until you say yes to the rule once. After that it runs on its own.
 
 Ask your agent: "List the no-show and late-cancel fees StyleSeat charged this month with client, date and amount, and draft a short note for each client."
 
@@ -201,7 +201,7 @@ As an API endpoint: Yes. Save the overdue list as an endpoint in Cotlet and call
 
 #### Can AI write and send my StyleSeat text and email campaigns to clients who have not booked in 8 weeks?
 
-Partly. StyleSeat sends campaigns from its Marketing menu, and they need connected payments. With Cotlet, your agent lists clients with no booking in 8 weeks and drafts the text and the email for each. Cotlet does not send texts itself. Nothing is sent until you say yes.
+Yes. StyleSeat sends campaigns from its Marketing menu, and they need connected payments. With Cotlet, an automation finds clients with no booking in 8 weeks every week in the cloud and sets up and sends the text and email from that menu. Nothing is sent until you say yes to the rule once. After that it runs on its own.
 
 Ask your agent: "List StyleSeat clients with no booking in 8 weeks and draft one short text and one email for each. Send nothing."
 
@@ -237,7 +237,7 @@ Ask your agent: "Read my client list from GlossGenius and prepare a StyleSeat im
 
 #### How do I move my StyleSeat client notes and color formulas to another booking app?
 
-Partly. StyleSeat keeps notes, photos and history on each client profile, and its help centre shows no notes export. With Cotlet, your agent reads each client's notes and formulas in your signed-in StyleSeat and saves them to a file or adds them to your new app. Nothing is added until you say yes.
+Yes. StyleSeat keeps notes, photos and history on each client profile, and its help centre shows no notes export. With Cotlet, your agent reads each client's notes and formulas in StyleSeat and saves them to a file or adds them to your new app. Nothing is added until you say yes. Then it does the whole move.
 
 Ask your agent: "Read the notes and color formulas on every StyleSeat client profile and save them to one CSV with the client name."
 
@@ -245,7 +245,7 @@ Ask your agent: "Read the notes and color formulas on every StyleSeat client pro
 
 #### How do I sync StyleSeat with Google Calendar and Apple Calendar so personal events block my booking times?
 
-Partly. StyleSeat syncs with Google Calendar from Calendar settings, and its help centre shows no Apple Calendar sync. With Cotlet, your agent reads your personal events in Google Calendar and blocks the matching times in your StyleSeat calendar. Nothing is blocked until you say yes.
+Yes. StyleSeat syncs with Google Calendar from Calendar settings, and its help centre shows no Apple Calendar sync. With Cotlet, an automation reads your Google Calendar or iCloud events every 15 minutes in the cloud and blocks those times in StyleSeat. Nothing is blocked until you say yes to the rule once. After that it runs on its own.
 
 Ask your agent: "Read my personal events in Google Calendar for next week and block those times in my StyleSeat calendar. Show me the list first."
 
